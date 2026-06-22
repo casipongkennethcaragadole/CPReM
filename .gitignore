@@ -41,3 +41,7 @@ public/mockServiceWorker.js
 # Env files
 .env*
 !.env.example
+
+# Large/generated files
+starter-kit.zip
+repomix-output.xml
