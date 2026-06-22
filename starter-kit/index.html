@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CPReM — Computerized Preventive Maintenance System</title>
+    <link rel="stylesheet" href="/loader.css" />
+    <script>
+      const loaderBg = localStorage.getItem('CPReM-initial-loader-bg')
+      const loaderColor = localStorage.getItem('CPReM-initial-loader-color')
+      if (loaderBg)
+        document.documentElement.style.setProperty('--initial-loader-bg', loaderBg)
+      if (loaderColor)
+        document.documentElement.style.setProperty('--initial-loader-color', loaderColor)
+    </script>
+  </head>
+  <body>
+    <div id="loading-bg">
+      <img src="/logo.png" alt="CPReM Logo" height="80" style="margin-block-end: 1.5rem;" />
+      <div class="loading">
+        <div class="effect-1 effects"></div>
+        <div class="effect-2 effects"></div>
+        <div class="effect-3 effects"></div>
+      </div>
+    </div>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
